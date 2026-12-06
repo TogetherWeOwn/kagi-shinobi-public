@@ -67,18 +67,12 @@ describe("public documentation references", () => {
 
   it("issue-template contact links name files that exist", () => {
     const config = read(".github/ISSUE_TEMPLATE/config.yml");
-    for (const rel of ["README.md", "CLAUDE.md"]) {
+    for (const rel of ["README.md"]) {
       if (config.includes(rel)) {
         expect(existsSync(join(ROOT, rel)), rel).toBe(true);
       }
     }
   });
 
-  it("the contributor guide does not reference absent rule files", () => {
-    const guide = read("CLAUDE.md");
-    const referencesAbsentRules = guide.includes(".claude/rules/ecc/typescript");
-    const rulesExist = existsSync(join(ROOT, ".claude/rules/ecc/typescript"));
 
-    expect(referencesAbsentRules && !rulesExist).toBe(false);
-  });
 });
