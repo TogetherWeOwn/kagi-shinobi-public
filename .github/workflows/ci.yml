@@ -130,7 +130,7 @@ jobs:
 
   # The single required check (CI standard). Passes when every
   # needed job succeeded or was skipped. Branch protection must require only
-  # this (+ pr-lint, secret-scan) — cutover via Operator card to the CEO,
+  # this (+ secret-scan) — cutover via Operator card to the CEO,
   # since ruleset writes are 403 for the GitHub App.
   ci-ok:
     # Public repositories run on GitHub-hosted runners.
