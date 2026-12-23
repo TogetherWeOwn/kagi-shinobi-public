@@ -56,8 +56,7 @@ in the tests. No override is introduced to force an incompatible dependency.
 The existing CI suite is the application compatibility/regression check.
 `test/ci/dependency-policy.test.ts` additionally guards the npm engine, strict
 configuration and both workflow bootstrap entry points. No application behavior
-or existing test expectation changes. Full suites run in GitHub Actions, not as
-local CI mirrors. `npm ci --dry-run` only validates lock/manifest consistency;
+or existing test expectation changes. `npm ci --dry-run` only validates lock/manifest consistency;
 it is not clean-install or build evidence.
 
 ## Unresolved, separately scoped work
